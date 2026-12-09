@@ -49,7 +49,7 @@
 
 1. Clone or download the project files into a single directory:
    ```bash
-   git clone https://github.com/arkar76011-cmd/<repository-name>.git
+   git clone https://github.com/arkar76011-cmd/8-Legged-Spider-Climb-Web-Pull-Clock.git
    ```
 2. Open `index.html` directly in any modern web browser (no build tools or external dependencies required).
 
