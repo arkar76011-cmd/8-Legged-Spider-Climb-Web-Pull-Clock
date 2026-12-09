@@ -2,8 +2,6 @@
 
 > **An interactive web clock featuring interlocking gear webs, real-time hands, and a 20-second spider climb and web-pull animation.**
 
-`ghh.html` is a standalone, single-file interactive web clock that runs directly in any modern browser with zero build steps or external dependencies. It combines a real-time analog clock with meshing web-patterned gears and a choreographed 20-second spider animation cycle.
-
 ## ✨ Key Features
 
 * **🕒 Real-Time Analog Clock:** Smoothly rotates hour, minute, and second hands based on your device's current local time.
