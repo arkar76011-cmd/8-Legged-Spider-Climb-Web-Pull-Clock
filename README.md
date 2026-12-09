@@ -38,7 +38,6 @@
 
 ## 👤 Author & Links
 
-* **GitHub:** [arkar76011-cmd](https://github.com/arkar76011-cmd)
 * **Telegram:** [@viper728](https://t.me/viper728)
 
 ## 📄 License
