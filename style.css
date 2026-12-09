@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at 50% 45%, #3d3f42 0%, #242629 65%, #181a1c 100%);
+    font-family: "Comic Sans MS", "Chalkboard SE", "Bradley Hand", cursive, sans-serif;
+    user-select: none;
+  }
+
+  .social-links {
+    position: fixed;
+    top: 18px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 20;
+  }
+
+  .social-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(243, 244, 246, 0.85);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .social-btn:hover {
+    transform: translateY(-2px) scale(1.06);
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.35);
+  }
+
+  .social-btn svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+  }
+
+  .clock-scene {
+    position: relative;
+    width: min(92vw, 760px);
+    aspect-ratio: 16 / 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .silk-thread {
+    position: absolute;
+    top: -15%;
+    left: 50%;
+    width: 1.5px;
+    height: 63%;
+    transform: translateX(-50%);
+    background: linear-gradient(to bottom, rgba(255,255,255,0.35), rgba(255,255,255,0.9));
+    z-index: 4;
+    pointer-events: none;
+  }
+
+  .gear-webs {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .numbers {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .num {
+    position: absolute;
+    color: rgba(215, 218, 222, 0.52);
+    font-size: clamp(1.25rem, 3.2vw, 2.5rem);
+    font-weight: 500;
+    transform: translate(-50%, -50%) rotate(var(--r, 0deg));
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+  }
+
+  .hands-layer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    z-index: 5;
+  }
+
+  .hand {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transform-origin: 50% 100%;
+    filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.55));
+  }
+
+  .hour-hand {
+    width: 7px;
+    height: clamp(85px, 16vw, 138px);
+    margin-left: -3.5px;
+  }
+
+  .minute-hand {
+    width: 5px;
+    height: clamp(125px, 23vw, 195px);
+    margin-left: -2.5px;
+  }
+
+  .second-hand {
+    width: 2px;
+    height: clamp(135px, 25vw, 210px);
+    margin-left: -1px;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 2px;
+  }
+
+  .tether-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 5;
+    pointer-events: none;
+  }
+
+  .spider-stage {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 6;
+    pointer-events: none;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.65));
+  }
